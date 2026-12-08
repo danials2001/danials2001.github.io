@@ -14,6 +14,10 @@ about making biological systems comprehensible. Same instinct, three substrates.
 
 <ul class="timeline">
 {% for t in site.data.timeline %}
-  <li><span class="when">{{ t.when }}</span><span{% if t.key %} class="key"{% endif %}>{% if t.link %}<a href="{{ t.link | relative_url }}">{{ t.what }}</a>{% else %}{{ t.what }}{% endif %}</span></li>
+  <li><span class="when">{{ t.when }}</span><span{% if t.link %} class="key"{% endif %}>{% if t.link %}<a href="{{ t.link | relative_url }}">{{ t.what }}</a>{% else %}{{ t.what }}{% endif %}</span></li>
 {% endfor %}
 </ul>
+
+## Outside work
+
+I teach Latin dance at Carnegie Mellon University's Salsa Club.

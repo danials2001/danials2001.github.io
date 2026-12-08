@@ -1,41 +1,44 @@
-# Newest first. "key: true" marks the five projects on /work.
+# Newest first. "link" points to a project on /work; linked rows are bold.
+- when: "2026–"
+  what: "Google · AI Forward Deployed Engineer, Healthcare & Life Sciences, Pittsburgh"
 - when: "2026"
   what: "Google · scoped and mentored a project on data leakage in ADME benchmarks"
   link: /work/#adme-leakage
-  key: true
 - when: "2026"
   what: "Nanobody–antigen molecular dynamics, OpenMM, PDB 7JVB"
   link: /work/#nanobody-md
-  key: true
-- when: ""   # TODO(Daniel): years at Google
-  what: "Google · software engineer, observability frontend"
+- when: "2025–26"
+  what: "Google · software engineer, GCP Observability Analytics"
 - when: "2024–25"
-  what: "UC Santa Barbara · Computer Science PhD program, first year"
+  what: "UC Santa Barbara · Computer Science PhD program · Human-AI Lab with Dr. Misha Sra"
 - when: "2024"
-  what: "Adobe · intern, multimodal LLM benchmarking"
+  what: "Adobe · software development intern, multimodal LLM evaluation"
+- when: "2024"
+  what: "Booz Allen Hamilton · software engineer / consultant"
+- when: "2024"
+  what: "MIT Reality Hack · prize winner, HeaVR weight-simulating VR controller"
 - when: "2023"
-  what: "NASA SUITS · selected finalist, AR navigation for a lunar EVA"
+  what: "University of Maryland · B.S. Computer Science and Mathematics, double degree"
+- when: "2023"
+  what: "UMD GAMMA Lab · redirected walking in VR"
+- when: "2023"
+  what: "Google · software engineering intern, Google Meet Timer API"
+- when: "2022–23"
+  what: "NASA SUITS · selected finalist, AR navigation for lunar missions"
   link: /work/#nasa-suits
-  key: true
-- when: "2023"
-  what: "Google · software engineering intern"
-- when: "2023"
-  what: "University of Maryland · B.S. Mathematics, B.S. Computer Science"
-- when: "2020–23"
-  what: "Gemstone Honors · brain–computer interface for upper-arm prosthetics"
-  link: /work/#bci-prosthetic
-  key: true
-- when: "UMD"    # TODO(Daniel): years
-  what: "Immersive Media Design Lab · real-time point cloud rendering in VR"
+- when: "2022–23"
+  what: "NASA / UMD Immersive Media Design Lab · point cloud rendering in VR"
   link: /work/#point-clouds
-  key: true
-- when: "UMD"    # TODO(Daniel): years
-  what: "SHPE chapter president"
 - when: "2022"
-  what: "Tableau / Salesforce · software engineering intern"
+  what: "Salesforce (Tableau) · software engineer intern"
+- when: "2021–22"
+  what: "President, SHPE UMD chapter"
 - when: "2021"
   what: "Booz Allen Hamilton · cyber intern"
 - when: "2021"
   what: "Textron Systems · software engineering intern"
-- when: "2020"
-  what: "UMD Division of IT · software engineer"
+- when: "2020–23"
+  what: "Gemstone Honors · BCIPRO, brain–computer interface for upper-arm prosthetics"
+  link: /work/#bci-prosthetic
+- when: "2019"
+  what: "University of Maryland · starts B.S."

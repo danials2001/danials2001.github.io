@@ -4,12 +4,11 @@ url: https://danials2001.github.io
 baseurl: ""
 lang: en
 
-# TODO(Daniel): set the public email address for the footer. The footer hides it while empty.
-email: ""
+email: danials2001@gmail.com
 github: danials2001
 linkedin: danials2001
 
-# TODO(Daniel): add the PDF at files/Daniel_Lopez_CV.pdf. The /cv page links to it.
+# Put a CV PDF here to show a download link on /cv. The link is hidden while the file is missing.
 cv_pdf: /files/Daniel_Lopez_CV.pdf
 
 collections:

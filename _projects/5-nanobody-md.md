@@ -3,8 +3,8 @@ order: 5
 anchor: nanobody-md
 title: Nanobody–antigen molecular dynamics
 when: 2026
-where: Independent
-stack: [OpenMM, PDB 7JVB, explicit solvent]
+where: ""
+stack: [OpenMM, PDBFixer, MDAnalysis, PDB 7JVB]
 figure: nanobody
 fig_caption: "Press Play to run thermal motion. Interface contacts are scored by the fraction of frames they survive; the list ranks them live. Drag to turn. Schematic chains and synthetic motion, not the 7JVB coordinates or the real trajectory."
 built: >-

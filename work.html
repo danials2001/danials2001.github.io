@@ -10,7 +10,7 @@ figures: true
 {% for p in site.projects %}
 <article class="project" id="{{ p.anchor }}">
   <h2><a href="#{{ p.anchor }}">{{ p.title }}</a></h2>
-  <p class="meta">{% if p.when != "" %}<span>{{ p.when }}</span>{% endif %}<span>{{ p.where }}</span></p>
+  <p class="meta">{% if p.when != "" %}<span>{{ p.when }}</span>{% endif %}{% if p.where != "" %}<span>{{ p.where }}</span>{% endif %}</p>
 
   {% if p.figure %}
   <figure class="fig3d" data-fig="{{ p.figure }}">
@@ -33,3 +33,12 @@ figures: true
   <p class="mono">{{ p.stack | join: " · " }}</p>
 </article>
 {% endfor %}
+
+<section class="project" id="more">
+  <h2><a href="#more">More research</a></h2>
+  <ul class="timeline">
+    <li><span class="when">2024–25</span><span><b>Hand grip pressure visualization for task assistance.</b> UCSB Human-AI Lab, advised by Dr. Misha Sra. Designed and ran a user study of pressure-glove use across VR visualization methods.</span></li>
+    <li><span class="when">2024</span><span><b>HeaVR, a VR controller that simulates weight.</b> MIT Reality Hack, winner of the "Thinking Like a Hardware Engineer" prize. A Meta Quest 3 simulation linked to an Arduino ESP32 over Bluetooth for real-time tactile and weight feedback.</span></li>
+    <li><span class="when">2023</span><span><b>Persistent distractor-based redirection for natural walking.</b> UMD GAMMA Lab, advised by Dr. Aniket Bera and Dr. Dinesh Manocha. A procedurally generated Unity environment that uses splines and diegetic distractors to redirect users inside small physical spaces.</span></li>
+  </ul>
+</section>
