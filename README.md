@@ -15,4 +15,5 @@ Search the repository for `TODO(Daniel)`:
 
 - "What it taught me" for NASA SUITS and the point cloud renderer.
 - The home page sentence, the About paragraph, and the `/now` page: replace with your own words.
+- Salsa videos: add YouTube ids to `_data/dance_videos.yml`. The Videos section on /salsa appears once the list has entries.
 - Optional: a CV PDF at `files/Daniel_Lopez_CV.pdf`. `/cv` shows a download link only when the file exists.

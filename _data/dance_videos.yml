@@ -1,0 +1,6 @@
+# YouTube videos for /salsa. Each entry needs the video id (the part after v= in the URL) and a title.
+# The page shows a thumbnail and loads the player only on click.
+# Example:
+# - id: dQw4w9WgXcQ
+#   title: Social dancing at the CMU Salsa Club
+[]

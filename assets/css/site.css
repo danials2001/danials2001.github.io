@@ -128,3 +128,16 @@ hr { border: 0; border-top: 1px solid var(--rule); margin: 3rem 0; }
 .fig3d.hero { margin-top: 0.5rem; }
 .fig3d.hero .stage { aspect-ratio: 16 / 9; background: transparent; border: 0; }
 .fig3d.hero .hud { top: auto; bottom: 0.5rem; text-align: center; }
+
+/* Salsa page */
+.salsa-count {
+  position: absolute; right: 0.75rem; top: 0.5rem; display: flex; gap: 0.5rem;
+  font-family: var(--mono); font-size: 1.1rem; color: var(--muted); pointer-events: none;
+}
+.salsa-count span { width: 1ch; text-align: center; transition: transform 0.08s, color 0.08s; }
+.salsa-count span.on { color: var(--accent); transform: scale(1.5); font-weight: 700; }
+.videos { display: grid; grid-template-columns: repeat(auto-fill, minmax(14rem, 1fr)); gap: 1rem; }
+.videos .yt { padding: 0; border: 1px solid var(--rule); border-radius: 6px; background: var(--panel); cursor: pointer; text-align: left; font: 0.9rem/1.4 var(--sans); color: var(--fg); overflow: hidden; }
+.videos .yt img { display: block; width: 100%; height: auto; aspect-ratio: 16 / 9; object-fit: cover; }
+.videos .yt span { display: block; padding: 0.5rem 0.75rem; }
+.videos iframe { width: 100%; aspect-ratio: 16 / 9; border: 0; border-radius: 6px; }

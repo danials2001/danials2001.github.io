@@ -1,0 +1,42 @@
+---
+layout: default
+title: Salsa
+permalink: /salsa/
+figures: true
+description: Daniel teaches Latin dance at Carnegie Mellon University's Salsa Club.
+---
+<h1>Salsa</h1>
+<p class="lede">Off the clock, I teach Latin dance at Carnegie Mellon University's Salsa Club.</p>
+<p>Follow along on Instagram: <a href="https://www.instagram.com/{{ site.instagram }}/">@{{ site.instagram }}</a>.</p>
+
+<figure class="fig3d" data-fig="salsa">
+  <div class="stage" role="img" aria-label="Two 3D dancers doing a salsa basic step, with an optional live rhythm section">
+    <div class="poster">Loading the dance floor…</div>
+  </div>
+  <div class="controls"></div>
+  <figcaption>Press Play music for a live clave, cowbell, conga, bass and piano groove, built in your browser. Pick a move; it starts on the next 1. Drag to walk around the floor.</figcaption>
+</figure>
+
+{% if site.data.dance_videos.size > 0 %}
+<h2>Videos</h2>
+<div class="videos">
+{% for vid in site.data.dance_videos %}
+  <button class="yt" type="button" data-id="{{ vid.id }}" aria-label="Play video: {{ vid.title }}">
+    <img src="https://i.ytimg.com/vi/{{ vid.id }}/hqdefault.jpg" alt="" loading="lazy" width="480" height="360">
+    <span>{{ vid.title }}</span>
+  </button>
+{% endfor %}
+</div>
+<script>
+  document.querySelectorAll('.yt').forEach((b) => b.addEventListener('click', () => {
+    const f = document.createElement('iframe');
+    f.src = 'https://www.youtube-nocookie.com/embed/' + b.dataset.id + '?autoplay=1';
+    f.title = b.getAttribute('aria-label');
+    f.allow = 'autoplay; encrypted-media; picture-in-picture';
+    f.allowFullscreen = true;
+    b.replaceWith(f);
+  }));
+</script>
+{% endif %}
+
+<p class="muted"><a href="{{ '/about/' | relative_url }}">Back to the serious stuff</a></p>

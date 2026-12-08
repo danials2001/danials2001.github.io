@@ -20,4 +20,4 @@ about making biological systems comprehensible. Same instinct, three substrates.
 
 ## Outside work
 
-I teach Latin dance at Carnegie Mellon University's Salsa Club.
+I teach Latin dance at Carnegie Mellon University's Salsa Club. [Come dance](/salsa/).
