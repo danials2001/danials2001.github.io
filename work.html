@@ -1,0 +1,35 @@
+---
+layout: default
+title: Work
+permalink: /work/
+figures: true
+---
+<h1>Work</h1>
+<p class="muted">Five projects. Each figure loads when you scroll to it. Drag to turn; the buttons under it do the rest.</p>
+
+{% for p in site.projects %}
+<article class="project" id="{{ p.anchor }}">
+  <h2><a href="#{{ p.anchor }}">{{ p.title }}</a></h2>
+  <p class="meta">{% if p.when != "" %}<span>{{ p.when }}</span>{% endif %}<span>{{ p.where }}</span></p>
+
+  {% if p.figure %}
+  <figure class="fig3d" data-fig="{{ p.figure }}">
+    <div class="stage" role="img" aria-label="Interactive 3D figure: {{ p.title }}">
+      <div class="poster">Interactive 3D figure, loads on scroll</div>
+    </div>
+    <div class="controls"></div>
+    <figcaption>{{ p.fig_caption }}</figcaption>
+  </figure>
+  {% endif %}
+
+  {{ p.content }}
+  <p class="label">What I built</p>
+  <p>{{ p.built }}</p>
+  {% if p.lesson != "" %}
+  <p class="label">What it taught me</p>
+  <p>{{ p.lesson }}</p>
+  {% endif %}
+  <p class="label">Stack</p>
+  <p class="mono">{{ p.stack | join: " · " }}</p>
+</article>
+{% endfor %}

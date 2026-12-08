@@ -1,0 +1,41 @@
+# Newest first. "key: true" marks the five projects on /work.
+- when: "2026"
+  what: "Google · scoped and mentored a project on data leakage in ADME benchmarks"
+  link: /work/#adme-leakage
+  key: true
+- when: "2026"
+  what: "Nanobody–antigen molecular dynamics, OpenMM, PDB 7JVB"
+  link: /work/#nanobody-md
+  key: true
+- when: ""   # TODO(Daniel): years at Google
+  what: "Google · software engineer, observability frontend"
+- when: "2024–25"
+  what: "UC Santa Barbara · Computer Science PhD program, first year"
+- when: "2024"
+  what: "Adobe · intern, multimodal LLM benchmarking"
+- when: "2023"
+  what: "NASA SUITS · selected finalist, AR navigation for a lunar EVA"
+  link: /work/#nasa-suits
+  key: true
+- when: "2023"
+  what: "Google · software engineering intern"
+- when: "2023"
+  what: "University of Maryland · B.S. Mathematics, B.S. Computer Science"
+- when: "2020–23"
+  what: "Gemstone Honors · brain–computer interface for upper-arm prosthetics"
+  link: /work/#bci-prosthetic
+  key: true
+- when: "UMD"    # TODO(Daniel): years
+  what: "Immersive Media Design Lab · real-time point cloud rendering in VR"
+  link: /work/#point-clouds
+  key: true
+- when: "UMD"    # TODO(Daniel): years
+  what: "SHPE chapter president"
+- when: "2022"
+  what: "Tableau / Salesforce · software engineering intern"
+- when: "2021"
+  what: "Booz Allen Hamilton · cyber intern"
+- when: "2021"
+  what: "Textron Systems · software engineering intern"
+- when: "2020"
+  what: "UMD Division of IT · software engineer"

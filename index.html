@@ -1,0 +1,17 @@
+---
+layout: default
+---
+<h1>Daniel Lopez</h1>
+<p class="lede">Computer science and mathematics → VR and HCI research → software engineering at Google → the intersection of AI and the life sciences.</p>
+{% comment %}TODO(Daniel): replace with your own two or three sentences on the thread. Keep it to one line of reasoning.{% endcomment %}
+<p>Each step was about making a complex system legible: physical and spatial systems through an interface, software systems through observability, and now biological systems through computation.</p>
+
+<h2>Work</h2>
+<ul class="project-index">
+{% for p in site.projects %}
+  <li><a href="{{ '/work/' | relative_url }}#{{ p.anchor }}">{{ p.title }}</a><span class="yr">{{ p.when }}</span></li>
+{% endfor %}
+</ul>
+<p class="muted">Each project has an interactive 3D figure on the <a href="{{ '/work/' | relative_url }}">work page</a>.</p>
+
+<p><a href="{{ '/now/' | relative_url }}">Now</a> · <a href="{{ '/about/' | relative_url }}">About</a> · <a href="{{ '/cv/' | relative_url }}">CV</a></p>
