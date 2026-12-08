@@ -118,3 +118,13 @@ hr { border: 0; border-top: 1px solid var(--rule); margin: 3rem 0; }
 @media (prefers-reduced-motion: reduce) {
   * { scroll-behavior: auto !important; transition: none !important; }
 }
+
+/* Home page: the headline phrases drive the hero swarm. */
+.thread-step {
+  font: inherit; color: inherit; background: none; border: 0; padding: 0; cursor: pointer;
+  text-decoration: underline dotted var(--accent); text-underline-offset: 0.2em; text-decoration-thickness: 2px;
+}
+.thread-step:hover, .thread-step[aria-pressed="true"] { color: var(--accent); text-decoration-style: solid; }
+.fig3d.hero { margin-top: 0.5rem; }
+.fig3d.hero .stage { aspect-ratio: 16 / 9; background: transparent; border: 0; }
+.fig3d.hero .hud { top: auto; bottom: 0.5rem; text-align: center; }

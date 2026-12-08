@@ -22,7 +22,7 @@ if (!hasWebGL()) {
       io.unobserve(e.target);
       const el = e.target;
       const poster = el.querySelector('.poster');
-      if (poster) poster.textContent = 'Loading…';
+      if (poster && !el.classList.contains('hero')) poster.textContent = 'Loading…';
       import(`./fig/${el.dataset.fig}.js`)
         .then((m) => m.default(el))
         .then(() => poster && poster.remove())
