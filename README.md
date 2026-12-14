@@ -7,6 +7,10 @@ Personal site. Plain Jekyll (no theme), built by GitHub Pages.
 - 3D figures: `assets/js/fig/<name>.js`, one per project, with Three.js vendored in `assets/vendor/`.
   `assets/js/figures.js` loads a figure only when it scrolls near the viewport.
 
+Dance replay on /salsa: `tools/dance_lift.py` turns pose tracks (YOLO11-pose + ByteTrack, one JSON per video)
+into `assets/data/<name>.json`, which `assets/js/fig/replay.js` plays as two low-poly figures. Run it with
+`python -I tools/dance_lift.py track.json video.mp4 assets/data/<name>.json`.
+
 Local preview: `bundle install && bundle exec jekyll serve`
 
 ## Open items

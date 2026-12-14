@@ -17,6 +17,16 @@ description: Daniel teaches Latin dance at Carnegie Mellon University's Salsa Cl
   <figcaption>Press Play music for a live clave, cowbell, conga, bass and piano groove, built in your browser. Pick a move; it starts on the next 1. Drag to walk around the floor.</figcaption>
 </figure>
 
+<h2>From the floor</h2>
+<p>Salsa night at the Boat House, recreated in 3D from a 24.8-second phone video. I lead.</p>
+<figure class="fig3d" data-fig="replay" data-src="{{ '/assets/data/boathouse.json' | relative_url }}">
+  <div class="stage" role="img" aria-label="Two low-poly figures replaying a real salsa dance, recovered from video">
+    <div class="poster">Loading the replay…</div>
+  </div>
+  <div class="controls"></div>
+  <figcaption>Pose tracking (YOLO11-pose) on each video frame, lifted to 3D with fixed bone lengths. Depth is an estimate from one camera, so it reads best from the front. Faded legs were out of frame and are filled in. Drag to walk around.</figcaption>
+</figure>
+
 {% if site.data.dance_videos.size > 0 %}
 <h2>Videos</h2>
 <div class="videos">
