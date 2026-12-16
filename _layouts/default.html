@@ -3,9 +3,13 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>{% if page.title %}{{ page.title }} · {% endif %}{{ site.title }}</title>
+<title>{% if page.title %}{{ page.title }} | {% endif %}{{ site.title }}</title>
 <meta name="description" content="{{ page.description | default: site.description }}">
 <meta name="color-scheme" content="light dark">
+<meta property="og:title" content="{% if page.title %}{{ page.title }} | {% endif %}{{ site.title }}">
+<meta property="og:description" content="{{ page.description | default: site.description }}">
+<meta property="og:image" content="{{ '/assets/img/og.jpg' | absolute_url }}">
+<meta property="og:type" content="website">
 <link rel="icon" href="{{ '/assets/favicon.svg' | relative_url }}" type="image/svg+xml">
 <link rel="stylesheet" href="{{ '/assets/css/site.css' | relative_url }}">
 <link rel="canonical" href="{{ page.url | absolute_url }}">
@@ -13,21 +17,28 @@
 <body>
 <a class="skip" href="#main">Skip to content</a>
 <header class="site-header">
-  <a class="name" href="{{ '/' | relative_url }}">{{ site.title }}</a>
-  <nav aria-label="Main">
-    {% assign nav = "work:/work/,now:/now/,about:/about/,cv:/cv/" | split: "," %}
-    {% for item in nav %}{% assign p = item | split: ":" %}
-    <a href="{{ p[1] | relative_url }}"{% if page.url == p[1] %} aria-current="page"{% endif %}>{{ p[0] }}</a>
-    {% endfor %}
-  </nav>
+  <div class="wrap">
+    <a class="name" href="{{ '/' | relative_url }}">{{ site.title }}</a>
+    <nav aria-label="Main">
+      {% assign nav = "About:/,Projects:/projects/,CV:/cv/" | split: "," %}
+      {% for item in nav %}{% assign p = item | split: ":" %}
+      <a href="{{ p[1] | relative_url }}"{% if page.url == p[1] or page.url == '/index.html' and p[1] == '/' %} aria-current="page"{% endif %}>{{ p[0] }}</a>
+      {% endfor %}
+    </nav>
+  </div>
 </header>
-<main id="main">
+<main id="main"><div class="wrap">
 {{ content }}
-</main>
+</div></main>
 <footer class="site-footer">
-  {% if site.email != "" %}<a href="mailto:{{ site.email }}">{{ site.email }}</a> · {% endif %}
-  <a href="https://github.com/{{ site.github }}">GitHub</a> ·
-  <a href="https://www.linkedin.com/in/{{ site.linkedin }}">LinkedIn</a>
+  <div class="wrap">
+    <span>&copy; {{ site.time | date: "%Y" }} Daniel Lopez</span>
+    <nav aria-label="Contact">
+      <a href="mailto:{{ site.email }}">Email</a>
+      <a href="https://github.com/{{ site.github }}">GitHub</a>
+      <a href="https://www.linkedin.com/in/{{ site.linkedin }}">LinkedIn</a>
+    </nav>
+  </div>
 </footer>
 {% if page.figures %}<script type="module" src="{{ '/assets/js/figures.js' | relative_url }}"></script>{% endif %}
 </body>

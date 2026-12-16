@@ -3,10 +3,8 @@ layout: default
 title: CV
 permalink: /cv/
 ---
-# CV
-
 {% assign pdf = site.static_files | where: "path", site.cv_pdf | first %}
-{% if pdf %}<p><a href="{{ site.cv_pdf | relative_url }}">Download the CV (PDF)</a></p>{% endif %}
+<div class="cv-head"><h1>CV</h1>{% if pdf %}<a href="{{ site.cv_pdf | relative_url }}">Download PDF</a>{% endif %}</div>
 
 ## Experience
 
@@ -21,10 +19,10 @@ permalink: /cv/
 
 ## Research
 
-- **Hand grip pressure visualization for task assistance** · UCSB Human-AI Lab, Dr. Misha Sra · Sep 2024 – Jun 2025
-- **Redirected walking in small physical spaces** · UMD GAMMA Lab, Dr. Aniket Bera and Dr. Dinesh Manocha · Sep – Dec 2023
-- **[Point cloud rendering for VR](/work/#point-clouds)** · NASA / UMD Immersive Media Design Lab, Dr. Roger Eastman · Oct 2022 – May 2023
-- **[BCIPRO](/work/#bci-prosthetic)** · UMD Gemstone Honors team thesis · May 2020 – May 2023
+- **[Hand grip pressure visualization for task assistance](/projects/#grip-pressure)** · UCSB Human-AI Lab, Dr. Misha Sra · Sep 2024 – Jun 2025
+- **[Redirected walking in small physical spaces](/projects/#redirected-walking)** · UMD GAMMA Lab, Dr. Aniket Bera and Dr. Dinesh Manocha · Sep – Dec 2023
+- **[Point cloud rendering for VR](/projects/#point-clouds)** · NASA / UMD Immersive Media Design Lab, Dr. Roger Eastman · Oct 2022 – May 2023
+- **[BCIPRO](/projects/#bci-prosthetic)** · UMD Gemstone Honors team thesis · May 2020 – May 2023
 
 ## Education
 

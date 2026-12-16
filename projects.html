@@ -1,0 +1,19 @@
+---
+layout: default
+title: Projects
+permalink: /projects/
+---
+<h1>Projects</h1>
+<p class="muted">Research and engineering work, newest first. Full dates are on the <a href="{{ '/cv/' | relative_url }}">CV</a>.</p>
+
+{% for p in site.projects %}
+<article class="project{% if p.image %} has-image{% endif %}" id="{{ p.anchor }}">
+  {% if p.image %}<div class="shot"><img src="{{ p.image | relative_url }}" alt="{{ p.image_alt }}" loading="lazy"></div>{% endif %}
+  <div>
+    <h3>{{ p.title }}</h3>
+    <p class="meta">{{ p.when }}{% if p.org != "" %} · {{ p.org }}{% endif %}</p>
+    {{ p.content }}
+    <p class="tools">{{ p.tools | join: " · " }}</p>
+  </div>
+</article>
+{% endfor %}

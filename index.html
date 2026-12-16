@@ -1,25 +1,56 @@
 ---
 layout: default
-figures: true
 ---
-<h1>Daniel Lopez</h1>
-<p class="lede"><button class="thread-step" type="button">Computer science and mathematics</button> → <button class="thread-step" type="button">VR and HCI research</button> → <button class="thread-step" type="button">software engineering at Google</button> → <button class="thread-step" type="button">the intersection of AI and the life sciences</button>.</p>
-
-<figure class="fig3d hero" data-fig="thread">
-  <div class="stage" role="img" aria-label="A particle swarm that morphs through four shapes: a Lorenz attractor, the Moon, a service graph, and a DNA double helix">
-    <div class="poster">Loading…</div>
+<section class="intro">
+  <img src="{{ '/assets/img/daniel.jpg' | relative_url }}" alt="Daniel Lopez" width="640" height="640">
+  <div>
+    <h1>Daniel Lopez</h1>
+    <p class="role">AI Forward Deployed Engineer, Healthcare &amp; Life Sciences at Google · Pittsburgh, PA</p>
+    <p>I am a software engineer at Google. Since June 2026 I have worked as an AI Forward Deployed Engineer
+    on the Healthcare &amp; Life Sciences team. Before that, I was a software engineer on Google Cloud
+    Observability, where I worked on Logs Explorer.</p>
+    <p>I studied computer science and mathematics at the University of Maryland, and spent a year in the
+    Computer Science PhD program at UC Santa Barbara in Dr. Misha Sra's Human-AI Lab. Most of my research
+    has been in virtual reality and human-computer interaction, including work with NASA. My work now is
+    in computational biology: molecular dynamics, and the evaluation of machine learning models for drug
+    discovery.</p>
+    <div class="links">
+      <a href="mailto:{{ site.email }}">{{ site.email }}</a>
+      <a href="https://github.com/{{ site.github }}">GitHub</a>
+      <a href="https://www.linkedin.com/in/{{ site.linkedin }}">LinkedIn</a>
+      <a href="{{ '/cv/' | relative_url }}">CV</a>
+    </div>
   </div>
-  <figcaption>Click a phrase above or tap the swarm to change shape. Move through it to scatter it. Drag to turn.</figcaption>
-</figure>
-{% comment %}TODO(Daniel): replace with your own two or three sentences on the thread. Keep it to one line of reasoning.{% endcomment %}
-<p>Each step was about making a complex system legible: physical and spatial systems through an interface, software systems through observability, and now biological systems through computation.</p>
+</section>
 
-<h2>Work</h2>
-<ul class="project-index">
-{% for p in site.projects %}
-  <li><a href="{{ '/work/' | relative_url }}#{{ p.anchor }}">{{ p.title }}</a><span class="yr">{{ p.when }}</span></li>
+<h2>Selected projects</h2>
+<div class="cards">
+{% for p in site.projects limit: 6 %}
+  <a class="card" href="{{ '/projects/' | relative_url }}#{{ p.anchor }}">
+    {% if p.image %}<img src="{{ p.image | relative_url }}" alt="" loading="lazy">{% endif %}
+    <div class="when">{{ p.when }}</div>
+    <h3>{{ p.title }}</h3>
+    <p>{{ p.summary }}</p>
+  </a>
 {% endfor %}
-</ul>
-<p class="muted">Each project has an interactive 3D figure on the <a href="{{ '/work/' | relative_url }}">work page</a>.</p>
+</div>
+<p style="margin-top:1rem"><a href="{{ '/projects/' | relative_url }}">All projects</a></p>
 
-<p><a href="{{ '/now/' | relative_url }}">Now</a> · <a href="{{ '/about/' | relative_url }}">About</a> · <a href="{{ '/cv/' | relative_url }}">CV</a></p>
+<h2>Experience</h2>
+<ul class="entries">
+  <li><span class="what"><b>Google</b>, AI Forward Deployed Engineer, Healthcare &amp; Life Sciences<span class="sub">Pittsburgh, PA</span></span><span class="when">2026 – now</span></li>
+  <li><span class="what"><b>Google</b>, Software Engineer, GCP Observability Analytics<span class="sub">Logs Explorer: SQL schema inference, facet aggregations, query-builder field chips</span></span><span class="when">2025 – 2026</span></li>
+  <li><span class="what"><b>Adobe</b>, Software Development Intern<span class="sub">Multimodal LLM test suite for layout design changes</span></span><span class="when">2024</span></li>
+  <li><span class="what"><b>Booz Allen Hamilton</b>, Software Engineer / Consultant</span><span class="when">2024</span></li>
+  <li><span class="what"><b>Google</b>, Software Engineering Intern<span class="sub">Backend services and a Timer API for Google Meet</span></span><span class="when">2023</span></li>
+  <li><span class="what"><b>Salesforce (Tableau)</b>, Software Engineer Intern</span><span class="when">2022</span></li>
+</ul>
+
+<h2>Education</h2>
+<ul class="entries">
+  <li><span class="what"><b>University of California, Santa Barbara</b><span class="sub">Computer Science PhD program, graduate coursework · Human-AI Lab</span></span><span class="when">2024 – 2025</span></li>
+  <li><span class="what"><b>University of Maryland, College Park</b><span class="sub">B.S. Computer Science and B.S. Mathematics · Gemstone Honors Program</span></span><span class="when">2019 – 2023</span></li>
+</ul>
+
+<h2>Outside work</h2>
+<p>I teach Latin dance at the Carnegie Mellon University Salsa Club. <a href="{{ '/salsa/' | relative_url }}">More on that here.</a></p>

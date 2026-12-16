@@ -2,10 +2,10 @@
 
 Personal site. Plain Jekyll (no theme), built by GitHub Pages.
 
-- Projects: one Markdown file each in `_projects/`. The `/work` page and the home page list read from them.
-- Timeline: `_data/timeline.yml`, shown on `/about`.
-- 3D figures: `assets/js/fig/<name>.js`, one per project, with Three.js vendored in `assets/vendor/`.
-  `assets/js/figures.js` loads a figure only when it scrolls near the viewport.
+- Projects: one Markdown file each in `_projects/`. `/projects/` and the home page cards read from them.
+  To add a picture, put it in `assets/img/` and set `image:` and `image_alt:` in the project's front matter.
+- Home page (about, experience, education): `index.html`. CV: `cv.md`.
+- 3D figures: only the salsa page uses them now (`assets/js/fig/`). The full 3D version of the site is on branch `3d-site`.
 
 Dance replay on /salsa: `tools/dance_lift.py` turns pose tracks (YOLO11-pose + ByteTrack, one JSON per video)
 into `assets/data/<name>.json`, which `assets/js/fig/replay.js` plays as two low-poly figures. Run it with
@@ -15,9 +15,7 @@ Local preview: `bundle install && bundle exec jekyll serve`
 
 ## Open items
 
-Search the repository for `TODO(Daniel)`:
-
-- "What it taught me" for NASA SUITS and the point cloud renderer.
-- The home page sentence, the About paragraph, and the `/now` page: replace with your own words.
+- Project pictures: none exist yet. Add them as described above.
+- The home page bio in `index.html`: check it and edit it in your own words.
 - Salsa videos: add YouTube ids to `_data/dance_videos.yml`. The Videos section on /salsa appears once the list has entries.
 - Optional: a CV PDF at `files/Daniel_Lopez_CV.pdf`. `/cv` shows a download link only when the file exists.
